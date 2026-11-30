@@ -27,8 +27,8 @@ nav ul {
 }
 
 nav ul li {
-  font-weight: var(--bold-font);
-  font-size: 25px;
+  font-weight: 600;
+  font-size: 1.25rem;
 }
 
 .burger-menu {

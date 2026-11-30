@@ -81,12 +81,33 @@
     height: 100%;
   }
 
+  .skills {
+    padding: 3rem 1rem;
+  }
+
   .skills-set {
-    flex-direction: column;
+    margin: 1rem 0 1.5rem;
+  }
+
+  /* 3 compact cards per row instead of one per row */
+  .flip-card {
+    width: 6.25rem;
+    height: 6.25rem;
+    margin: 6px;
+  }
+
+  .skills-wrapper img {
+    padding: 1rem;
   }
 
   .icon {
-    width: 10rem;
-    height: 10rem;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .flip-card-back h3 {
+    font-size: 0.8rem;
+    padding: 0 0.25rem;
   }
 }

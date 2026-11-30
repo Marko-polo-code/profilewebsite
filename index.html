@@ -318,9 +318,10 @@
     <i class="fa-solid fa-arrow-up scroll-up" id="scroll-up"></i>
 
     <footer>
-      <p class="copy">© 2023 Mark Müller</p>
+      <p class="copy">© <span id="year">2026</span> Mark Müller</p>
     </footer>
 
+    <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
     <script type="module" src="javascript/app.js"></script>
     <script
       type="module"
