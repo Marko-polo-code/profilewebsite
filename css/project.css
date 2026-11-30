@@ -28,8 +28,6 @@
   width: 21.875rem;
   padding: 1rem;
 
-  -webkit-box-reflect:below 2px linear-gradient(transparent, transparent, #0004);
-
   transform-origin:center;
   transform:perspective(800px) rotateY(25deg);
   transition:0.5s;
@@ -50,6 +48,7 @@
 }
 
 .project-details {
+  line-height: 1.5;
   margin-bottom: var(--bottom-margin);
 }
 
@@ -66,8 +65,18 @@
     flex-direction: column;
   }
 
+  .projects {
+    padding: 3rem 0;
+  }
+
+  .projects-container {
+    margin: 2rem 1rem;
+  }
+
   .project-container {
     width: 20.875rem;
-    margin-bottom: 175px;
+    max-width: 100%;
+    margin-bottom: 1.5rem;
+    transform: none; /* no hover on touch screens, so show cards flat */
   }
 }

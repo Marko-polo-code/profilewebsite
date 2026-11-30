@@ -13,7 +13,10 @@
 canvas {
   position: absolute;
   top: 0;
+  left: 50%;
+  transform: translateX(-50%); /* full-bleed, but only as tall as the hero */
   z-index: -1; /* Ensure the canvas is behind other elements */
+  pointer-events: none;
 }
 
 .hero img {
@@ -52,6 +55,8 @@ canvas {
   .hero {
     flex-direction: column;
     gap: 1.5rem;
+    height: auto;
+    padding: 3rem 0;
   }
 
   .hero img {
@@ -66,4 +71,4 @@ canvas {
   .bio h1 {
     text-align: center;
   }
-};
+}

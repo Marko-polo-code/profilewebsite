@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,900;1,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap");
 @import 'navbar.css';
 @import 'skills.css';
 @import 'hero.css';
@@ -10,7 +10,8 @@
 
 /* Variables */
 :root {
-  --font-family: Courier, monospace;
+  --font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --mono-font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
   --normal-font: 400;
   --font-size: large;
   --bold-font: 700;
@@ -56,6 +57,19 @@ a:hover {
 
 body {
   font-family: var(--font-family);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+h1, h2, h3 {
+  letter-spacing: -0.01em;
+}
+
+/* Monospace kept as an accent for the "code" touches */
+nav h1,
+.dynamic-text,
+.flip-card-back h3 {
+  font-family: var(--mono-font-family);
 }
 
 footer {

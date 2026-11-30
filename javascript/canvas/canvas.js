@@ -6,8 +6,17 @@ import { Ball } from './Ball.js'
 const canvas = document.querySelector('canvas');
 const ctx = canvas.getContext('2d');
 
-const width = canvas.width = window.innerWidth;
-const height = canvas.height = window.innerHeight;
+const hero = canvas.parentElement;
+
+// Size the canvas to the hero section only, so the balls never float over the text below it
+let width, height;
+
+function resizeCanvas() {
+  width = canvas.width = document.documentElement.clientWidth;
+  height = canvas.height = hero.offsetHeight;
+}
+
+resizeCanvas();
 
 // function to generate random number
 
@@ -58,6 +67,16 @@ function loop() {
 
    requestAnimationFrame(loop);
 }
+
+window.addEventListener('resize', () => {
+  resizeCanvas();
+  // keep balls inside the new bounds
+  for (const ball of balls) {
+    ball.x = Math.min(Math.max(ball.x, ball.size), width - ball.size);
+    ball.y = Math.min(Math.max(ball.y, ball.size), height - ball.size);
+  }
+  updateCanvasBackgroundColor();
+});
 
 loop();
 
